@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Manuscript / local drafts (keep off GitHub)
+*.docx
+*_paper*.md
+Manuscript.md
+Manuscript.txt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Model weights and checkpoints
+*.pth
+*.pt
+*.ckpt
+
+# Local working files (not for the repo)
+for_coauthor/
+for_coauthor.zip
+Documents/
+Datasets/
+refs_data/
+extracted_reviews.md
+response_letter_draft.md
+implementation_plan.md
+revision_notes.md
+scripts/
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
